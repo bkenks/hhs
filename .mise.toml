@@ -11,4 +11,4 @@ run = [
   "go get charm.land/bubbles/v2@latest",
   "go get charm.land/log/v2@latest",
   "go get github.com/donderom/bubblon/v2@latest"
-]
+] 
